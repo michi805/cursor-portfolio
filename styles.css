@@ -150,6 +150,9 @@ body {
 .reveal { opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; }
 .reveal.visible { opacity: 1; transform: translateY(0); }
 
+/* Contact section - red background */
+.contact { background: #dc2626; }
+
 /* Responsive */
 @media (max-width: 1024px) {
   .hero-inner { grid-template-columns: 1fr; }
