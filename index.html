@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="모던한 분위기의 개인 포트폴리오" />
+    <title>포트폴리오 | Your Name</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="logo" href="#top" aria-label="홈으로 이동">
+          <span class="logo-mark" aria-hidden="true">◆</span>
+          <span class="logo-text">Do it</span>
+        </a>
+        <nav class="nav" aria-label="주요 내비게이션">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="메뉴 열기">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+          <ul id="nav-menu" class="nav-menu">
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="히어로">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <h1 class="hero-title">디자인 감각과 개발 역량을 담은<br />모던 포트폴리오</h1>
+            <p class="hero-subtitle">프론트엔드 중심의 인터랙션과 사용자 경험을 중시합니다.</p>
+            <div class="hero-cta">
+              <a class="btn primary" href="#projects">프로젝트 보기</a>
+              <a class="btn ghost" href="#contact">연락하기</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects" aria-label="프로젝트">
+        <div class="container">
+          <header class="section-header reveal">
+            <h2>Selected Projects</h2>
+            <p>최근 작업한 프로젝트 일부를 소개합니다.</p>
+          </header>
+
+          <div class="project-grid">
+            <article class="card reveal">
+              <div class="card-media">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1200&auto=format&fit=crop" alt="대시보드 UI 미리보기" />
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Analytics Dashboard</h3>
+                <p class="card-desc">반응형 차트와 필터링을 제공하는 데이터 분석 대시보드.</p>
+                <ul class="tags" aria-label="사용 기술">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="btn small" href="#" aria-label="프로젝트 상세 보기">Details</a>
+                  <a class="btn small ghost" href="#" aria-label="라이브 데모">Live</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-media">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop" alt="컴포넌트 라이브러리 미리보기" />
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">UI Component Library</h3>
+                <p class="card-desc">일관된 디자인 시스템을 위한 경량 UI 컴포넌트 세트.</p>
+                <ul class="tags" aria-label="사용 기술">
+                  <li>Design</li>
+                  <li>Accessibility</li>
+                  <li>Performance</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="btn small" href="#">Details</a>
+                  <a class="btn small ghost" href="#">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-media">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="랜딩 페이지 미리보기" />
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Product Landing</h3>
+                <p class="card-desc">전환 최적화를 고려한 심플하고 세련된 랜딩 페이지.</p>
+                <ul class="tags" aria-label="사용 기술">
+                  <li>SEO</li>
+                  <li>Animation</li>
+                  <li>Responsive</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="btn small" href="#">Details</a>
+                  <a class="btn small ghost" href="#">Live</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact" aria-label="연락하기">
+        <div class="container">
+          <header class="section-header reveal">
+            <h2>Contact</h2>
+            <p>프로젝트 제안이나 협업 문의를 환영합니다.</p>
+          </header>
+
+          <form class="contact-form reveal" novalidate>
+            <div class="form-row">
+              <label for="name">이름</label>
+              <input id="name" name="name" type="text" placeholder="홍길동" required />
+              <p class="field-error" data-for="name"></p>
+            </div>
+            <div class="form-row">
+              <label for="email">이메일</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              <p class="field-error" data-for="email"></p>
+            </div>
+            <div class="form-row">
+              <label for="message">메시지</label>
+              <textarea id="message" name="message" rows="5" placeholder="내용을 입력해 주세요" required></textarea>
+              <p class="field-error" data-for="message"></p>
+            </div>
+            <div class="form-row inline">
+              <label class="checkbox">
+                <input type="checkbox" id="consent" required />
+                <span>답변을 위한 연락에 동의합니다.</span>
+              </label>
+              <p class="field-error" data-for="consent"></p>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn primary">메시지 보내기</button>
+            </div>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
+
